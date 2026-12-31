@@ -109,3 +109,43 @@ All tests run offline with mocked OpenRouter responses and isolated temporary st
 - Removed `google-generativeai` from `requirements.txt` and deleted `utils/gemini_llm.py`.
 - Replaced all Gemini inference, model selectors, health checks, and docs references with `utils/openrouter_llm.py` using OpenRouter's OpenAI-compatible endpoint (`https://openrouter.ai/api/v1`).
 - Unified vector store configuration (eliminated the broken ChromaDB vs FAISS mismatch across `config.py`, `vector_db.py`, `vector_database.py`, and `settings.py`).
+
+
+# AI Research Assistant
+
+## Overview
+AI Research Assistant is an AI-powered application designed to help users explore research topics, retrieve relevant information, and generate useful insights using Artificial Intelligence.
+
+## Features
+- AI-powered research assistance
+- Information retrieval
+- Content summarization
+- Question answering
+- Research insights generation
+- User-friendly interface
+
+## Technologies Used
+- Python
+- Artificial Intelligence
+- Generative AI
+- Large Language Models (LLMs)
+
+## Installation
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd ai-research-assistant
+pip install -r requirements.txt
+```
+
+## Run Project
+
+```bash
+python run.py
+```
+
+## Project Goal
+To explore Generative AI and develop an intelligent assistant that supports research and information discovery.
+
+## Author
+Developed as an AI learning project.
