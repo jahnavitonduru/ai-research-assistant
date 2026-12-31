@@ -1,0 +1,11 @@
+[project]
+name = "genai-workspace"
+version = "2.0.0"
+description = "Enterprise AI Research & Knowledge Platform powered by OpenRouter & Hybrid RAG"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --tb=short"
